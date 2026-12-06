@@ -1,6 +1,6 @@
 # rhemvi
 
-ρεμβη (rhémvi) — the act of letting your mind or imagination wander, in a dreamlike place and undefined time.
+ρέμβη (rhémvi) — the act of letting your mind or imagination wander, in a dreamlike place and undefined time.
 
 Not lost. Just drifting through time.
 
